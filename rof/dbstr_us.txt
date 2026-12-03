@@ -491,6 +491,7 @@
 57^6^Ignites your target's skin, doing between #1 and @1 damage.^0
 57^11^Drachnid^0
 57^12^Drachnids^0
+57^18^Beastman's Seals^0
 58^5^Magic^0
 58^6^Summons an earth elemental to aid you in battle.^0
 58^11^Solusek Ro^0
