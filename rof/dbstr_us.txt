@@ -37140,6 +37140,14 @@
 95318^2^Opportunist^0
 95319^4^You prepare to exploit an opening. Your next backstab is certain to land, with a greatly increased chance to critically hit and greatly increased damage.^0
 95320^4^Your dragoon training increases your accuracy, critical hit chance and minimum damage with every weapon, and gives you a chance to pierce your opponent's defenses. Your draconic affinity also renders you immune to fear and lets you land crippling blows.^0
+95321^1^Quivering Palm^0
+95321^2^Quivering Palm^0
+95322^4^You strike a nerve and set a deep vibration in your target. When it runs its course, the vibration bursts, harder the more experienced you are. If the target dies while still quivering, the vibration leaps to the nearest enemy already in the fight, a little weaker each time, up to twice.^0
+95323^1^Chi Blast^0
+95323^2^Chi Blast^0
+95324^4^You release a blast of chi at your target, drawn from your wisdom. If Boost is active, the blast consumes it and strikes twice as hard.^0
+95325^6^Sets a deep vibration in the target that bursts when it runs its course. If the target dies while still quivering, the vibration leaps to a nearby enemy in the fight.^0
+95326^6^Releases a blast of chi drawn from your wisdom. Consumes Boost for a much stronger blast.^0
 95400^6^Calls shadows to conceal you and your group, allowing all of you to move undetected by many creatures for up to %z.^0
 95401^6^[2HP] Deliver three powerful thrusts that leave you empowered, increasing your chance to double attack and the damage of your melee attacks for a short time. Skillchain property: Transfixion.^0
 95402^6^[2HP] Deliver a powerful draconic thrust with a chance to sear your foe with dragonfire that burns them over time. Skillchain property: Compression.^0
