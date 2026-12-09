@@ -37246,6 +37246,9 @@
 95826^6^[2HS] Cut your foe down with two strokes that scatter like cherry blossoms. Skillchain property: Compression.^0
 95827^6^Shakes a handful of crystal slivers out of the pouch, sharp enough to throw.^0
 95828^6^Speak to the lantern. Wystan Harrow may answer.^0
+95829^6^Create a renewer automaton out of spare parts. It mends and cures you and your group. Requires an air crystal fragment.^0
+95830^6^Fits your weapon with a mana accumulator for %z. Your blows have a chance to restore your mana.^0
+95831^6^Restores some of your mana.^0
 100182^6^Creates a cascade of magical energy that surrounds the target.^0
 100307^6^Drops a decaying pumpkin on the ground.^0
 100308^6^Poisons tidepools.^0
