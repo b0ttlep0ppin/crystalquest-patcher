@@ -1,3 +1,25 @@
+# Crystal Quest Patcher
+
+The patcher for [Crystal Quest](https://crystalquesteq.net), a custom EverQuest server on the RoF2 client.
+Download [CrystalQuest.exe](https://github.com/b0ttlep0ppin/crystalquest-patcher/releases/latest/download/CrystalQuest.exe),
+put it in your EverQuest folder next to `eqgame.exe`, and run it before you play. Setup help:
+[How to Play](https://crystalquesteq.net/join).
+
+It keeps these files up to date (they live in [`rof/`](rof)):
+
+- `spells_us.txt`, `dbstr_us.txt`, `SkillCaps.txt` (in the client folder and in `Resources`) and `BaseData.txt`,
+  exported from the server.
+- `eqhost.txt`, which points the client at the Crystal Quest login server, and the load screen.
+- `dinput8.dll`, the Crystal Quest client add-on, with its license in `dinput8_LICENSE.txt`. It is GPL v2; the source
+  is at [b0ttlep0ppin/crystalquest-client-dll](https://github.com/b0ttlep0ppin/crystalquest-client-dll).
+
+It never ships `eqgame.exe` or other EverQuest client files: you need your own legitimate copy of the RoF2 client.
+EverQuest is a registered trademark of Daybreak Game Company LLC; Crystal Quest is not affiliated with Daybreak.
+
+The rest of this page is the upstream [EQEmu Patcher](https://github.com/xackery/eqemupatcher) documentation.
+
+---
+
 # EQEmuPatcher
 
 EQEmu File Comparison and Patcher
