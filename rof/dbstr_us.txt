@@ -37167,13 +37167,13 @@
 95412^6^You shoot a jet of flame in a line before you, scorching every foe in its path with an initial blast and burning them for three ticks.^0
 95413^6^Releases a cloud of anesthetic gas over your group, causing you and your allies to stop breathing and appear dead to most creatures.^0
 95414^6^Causes your foe to shrink away from you in awe, drawing their anger and reducing their chance to hit by 8 percent.^0
-95415^6^You leap high into the air and come crashing down on your target with a piercing strike, recovering 25 endurance as you land.^0
-95416^6^You leap high into the air and come crashing down on your target with a piercing strike, recovering 50 endurance as you land.^0
-95417^6^You leap high into the air and come crashing down on your target with a piercing strike, recovering 75 endurance as you land.^0
-95418^6^You leap high into the air and come crashing down on your target with a piercing strike, recovering 100 endurance as you land.^0
-95419^6^You soar high above the battlefield and plunge onto your target with a devastating piercing strike, recovering 100 endurance as you land.^0
-95420^6^You soar high above the battlefield and plunge onto your target with a devastating piercing strike, recovering 130 endurance as you land.^0
-95421^6^You soar high above the battlefield and plunge onto your target with a devastating piercing strike, recovering 160 endurance as you land.^0
+95415^6^You leap high into the air and come crashing down on your target with a piercing strike, recovering 25 endurance as you land. It hits harder with a two-handed piercing weapon.^0
+95416^6^You leap high into the air and come crashing down on your target with a piercing strike, recovering 50 endurance as you land. It hits harder with a two-handed piercing weapon.^0
+95417^6^You leap high into the air and come crashing down on your target with a piercing strike, recovering 75 endurance as you land. It hits harder with a two-handed piercing weapon.^0
+95418^6^You leap high into the air and come crashing down on your target with a piercing strike, recovering 100 endurance as you land. It hits harder with a two-handed piercing weapon.^0
+95419^6^You soar high above the battlefield and plunge onto your target with a devastating piercing strike, recovering 100 endurance as you land. It hits harder with a two-handed piercing weapon.^0
+95420^6^You soar high above the battlefield and plunge onto your target with a devastating piercing strike, recovering 130 endurance as you land. It hits harder with a two-handed piercing weapon.^0
+95421^6^You soar high above the battlefield and plunge onto your target with a devastating piercing strike, recovering 160 endurance as you land. It hits harder with a two-handed piercing weapon.^0
 95422^6^[1HS] Strike at your foe in a rapid flurry of up to three blows, each one restoring some of your endurance.^0
 95423^6^[2HS] Cut at your foe with up to two lightning-quick draws of the blade, each one restoring some of your endurance.^0
 95424^6^[Archery] Looses a rapid barrage of three arrows at your foe.^0
