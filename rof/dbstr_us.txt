@@ -37246,7 +37246,7 @@
 95826^6^[2HS] Cut your foe down with two strokes that scatter like cherry blossoms. Skillchain property: Compression.^0
 95827^6^Shakes a handful of crystal slivers out of the pouch, sharp enough to throw.^0
 95828^6^Speak to the lantern. Wystan Harrow may answer.^0
-95829^6^Create a renewer automaton out of spare parts. It mends and cures you and your group. Requires an air crystal fragment.^0
+95829^6^Create a renewer automaton out of spare parts. It mends and cures you and your group. Requires a water crystal fragment.^0
 95830^6^Fits your weapon with a mana accumulator for %z. Your blows have a chance to restore your mana.^0
 95831^6^Restores some of your mana.^0
 100182^6^Creates a cascade of magical energy that surrounds the target.^0
@@ -37862,7 +37862,7 @@
 1051015^6^You are currently still refreshed from resting in a tent and thus cannot benefit from further tent rest.^0
 1051016^6^Create a bruiser automaton out of spare parts.^0
 1051017^6^Create a channeler automaton out of spare parts. Requires a fire crystal fragment.^0
-1051018^6^Create a puncturer automaton out of spare parts. Requires a water crystal fragment.^0
+1051018^6^Create a puncturer automaton out of spare parts. Requires an air crystal fragment.^0
 1051019^6^You inflict frostbite on your foe dealing damage over time.^0
 1051020^6^You repair your automaton restoring it's HP.^0
 1051021^6^You shoot a blast of of flame in a cone dealing fire damage for three ticks.^0
