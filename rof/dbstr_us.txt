@@ -36888,10 +36888,10 @@
 90007^4^You draw an ancient circle for you and your allies which increases your maximum HP, attack and renders you immune to fear.^0
 90008^1^Jump^0
 90008^2^Jump^0
-90008^4^You leap on top of your foe and strike them with your weapon!^0
+90008^4^You leap on top of your foe and strike them with your weapon! It hits harder with a two-handed piercing weapon.^0
 90009^1^High Jump^0
 90009^2^High Jump^0
-90009^4^You leap up high and drop on top of your foe to deliver a mighty blow!^0
+90009^4^You leap up high and drop on top of your foe to deliver a mighty blow! It hits harder with a two-handed piercing weapon.^0
 90010^1^Call Divine Hatchling^0
 90010^2^Divine Hatchling^0
 90010^4^You call forth a celestial hatchling to bolster your resists and occasionally heal your allies.^0
