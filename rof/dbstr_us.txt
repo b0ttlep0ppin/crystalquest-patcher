@@ -2379,10 +2379,10 @@
 513^2^Viru.^0
 513^3^Para.^0
 513^4^This ability causes your target to succumb to a sudden, violent attack, after which they are frequently unable to move for a time.  Each rank of this ability increases the amount of time that the victim remains immobile.  You may train the ranks of this ability at or after levels 61, 63, 65, 76, 78, 80, 81, 83 and 85.^0
-513^6^Calms the ferocity of many animals, making them less likely to attack.  This spell works on creatures up to level @1.^0
+513^6^Calms the ferocity of animals and insects, making them less likely to attack.  This spell works on creatures up to level @1.^0
 513^11^Spike Trap^0
 513^12^Spike Traps^0
-514^6^Incites fear in an animal target, causing them to flee.^0
+514^6^Incites fear in an animal or insect target, causing it to flee.^0
 514^11^Totem^0
 514^12^Totems^0
 515^6^Surrounds your body in a coat of thistles that increases your armor class, as well as harming those that strike you for %z.^0
