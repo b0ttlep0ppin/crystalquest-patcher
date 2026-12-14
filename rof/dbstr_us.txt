@@ -37249,6 +37249,16 @@
 95829^6^Create a renewer automaton out of spare parts. It mends and cures you and your group. Requires a water crystal fragment.^0
 95830^6^Fits your weapon with a mana accumulator for %z. Your blows have a chance to restore your mana.^0
 95831^6^Restores some of your mana.^0
+95832^6^Crushes your target with a blow that deals magic damage and briefly stuns it.^0
+95833^6^Fixes your target with an unblinking glare that sears it with magic.^0
+95834^6^Splashes your target with digestive acid that burns it and eats away at its armor for a short time.^0
+95835^6^Infects your target with a sewer fever that wears it down over time.^0
+95836^6^Coats your target in hot tar that slows its movement and burns it for a short time.^0
+95837^6^Opens a filthy wound that festers, dealing disease damage over time.^0
+95838^6^Blasts your target with choking soot, damaging it and weakening its attacks for a short time.^0
+95839^6^Strikes your target with brutal force, dealing damage and briefly stunning it.^0
+95840^6^Hurls a burning ember at your target.^0
+95841^6^Engulfs your target and those close beside it in digestive slime, draining their health to heal you.^0
 100182^6^Creates a cascade of magical energy that surrounds the target.^0
 100307^6^Drops a decaying pumpkin on the ground.^0
 100308^6^Poisons tidepools.^0
