@@ -37259,6 +37259,7 @@
 95839^6^Strikes your target with brutal force, dealing damage and briefly stunning it.^0
 95840^6^Hurls a burning ember at your target.^0
 95841^6^Engulfs your target and those close beside it in digestive slime, draining their health to heal you.^0
+95842^6^Draws a sewer rat to the lantern's light. It wanders off after a few minutes if nothing kills it.^0
 100182^6^Creates a cascade of magical energy that surrounds the target.^0
 100307^6^Drops a decaying pumpkin on the ground.^0
 100308^6^Poisons tidepools.^0
