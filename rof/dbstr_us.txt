@@ -36957,8 +36957,8 @@
 90117^4^You sacrifice your blood to further fuel your attacks, increasing your damage by 30 percent in exchange for 30 percent of your hp over the next 30 seconds.^0
 90118^1^Red Mage Trait^0
 90118^2^Red Mage Trait^0
-90119^4^Your Red Mage training allows you to wield both spell and blade. Your spells cast faster, you have a higher chance to regain your concentration and you have an increased chance to hit with your sword.^0
-90120^4^Your Red Mage training allows you to wield both spell and blade. Your spells cast faster, you have a higher chance to regain your concentration and you have an increased chance to hit with your sword. In addition the harmony between your spells and sword allows you a small chance to reflect a spell.^0
+90119^4^Your Red Mage training allows you to wield both spell and blade. You keep attacking with your weapon while you cast spells. Your spells cast faster, you have a higher chance to regain your concentration and you have an increased chance to hit with your sword.^0
+90120^4^Your Red Mage training allows you to wield both spell and blade. You keep attacking with your weapon while you cast spells. Your spells cast faster, you have a higher chance to regain your concentration and you have an increased chance to hit with your sword. In addition the harmony between your spells and sword allows you a small chance to reflect a spell.^0
 90121^1^Convert^0
 90121^2^Convert^0
 90121^4^You convert your 1000 health into 1000 mana.^0
