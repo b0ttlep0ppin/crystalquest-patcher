@@ -37233,7 +37233,7 @@
 95813^6^A naiad's soothing waters wash over your group, restoring #1 hit points and #2 mana.^0
 95814^6^Changes your appearance to that of a wolf for %z.^0
 95815^6^Changes your appearance to that of a bear for %z.^0
-95816^6^The power drill has mangled this target's defenses, greatly decreasing their AC and melee mitigation and causing them to bleed for %z.^0
+95816^6^The power drill has mangled this target's defenses, decreasing their AC, making them take more damage from melee attacks and causing them to bleed for %z.^0
 95817^6^The grace of Parting the Silk lingers, increasing your proc rate.^0
 95818^6^Divine energy flows through you, restoring your health and mana over time.^0
 95819^6^[1HP] Two deadly stabs that leave you primed to heal, increasing your chance to land critical heals for a short time. Skillchain property: Transfixion.^0
@@ -37945,7 +37945,7 @@
 1051087^6^[2HB] An aether contagion that spreads from target to target, cursing entities with a penalty to their resists, base stats, and healing received.^0
 1051088^6^[2HB] You strike your foe with your staff and briefly open a gate to hades, afflicting your enemy with a damage over time effect that gradually ramps up.^0
 1051089^6^[1HB] You rev a chainsaw and dig it into your foe, hitting them 10 times for moderate damage.^0
-1051090^6^[1HB] You ready a large drill and pierce your foe, dealing moderate damage three times and decreasing their AC and mitigation while bleeding them for 1 minute afterwards.^0
+1051090^6^[1HB] You ready a large drill and pierce your foe, dealing moderate damage three times. For 1 minute afterwards they bleed, have less AC and take more damage from melee attacks.^0
 1051091^6^[2HB] You swing your weapon with enough force to crush a rock, knocking back your foe and stunning them.^0
 1051092^6^You wind up a powerful swing landing an attack that deals heavy damage and causing the next 10 attacks to deal increases damage.^0
 1051093^6^You shut yourself off from the world, instantly recovering a large amount of mana but becoming blind and mesmerized for 18 seconds.^0
