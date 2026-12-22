@@ -36975,7 +36975,7 @@
 90128^4^Your ninja training has given you an increased chance to dodge and avoid melee attacks. In addition your chance to dual wield is increased as well as your accuracy and grants a small chance to repeat your primary hand attack round.^0
 90129^1^Daken^0
 90129^2^Daken^0
-90129^4^???^0
+90129^4^You weave shuriken throws into your melee attacks. For the next hour, your swings have a chance to hurl a shuriken at your foe for extra damage.^0
 90130^1^Dancer Trait^0
 90130^2^Dancer Trait^0
 90131^4^Your dancer training has given you an increased chance to dodge and to hit with 1 hand piercing weapons. Additionally you generate less hate.^0
